@@ -1,0 +1,9 @@
+<svg width="720" height="520" viewBox="0 0 720 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="520" rx="40" fill="#F3E9DD" />
+  <path d="M140 320C220 260 320 230 430 230C520 230 600 250 640 270" stroke="#D4A373" stroke-width="16" stroke-linecap="round" />
+  <path d="M140 320C180 350 230 370 300 370H560C610 370 640 350 650 330" stroke="#1F1F1F" stroke-width="20" stroke-linecap="round" />
+  <circle cx="250" cy="280" r="34" fill="#E7C9A9" />
+  <circle cx="320" cy="270" r="26" fill="#E0B88A" />
+  <circle cx="390" cy="265" r="20" fill="#D8A777" />
+  <text x="80" y="120" fill="#1F1F1F" font-family="Arial" font-size="32" font-weight="700">USTEPUP</text>
+</svg>

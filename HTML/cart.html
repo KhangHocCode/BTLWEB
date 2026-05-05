@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USTEPUP - Gio hang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/style.css" />
+</head>
+<body data-page="cart">
+  <nav class="navbar navbar-expand-lg navbar-light py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">USTEPUP</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto gap-3 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" data-nav="home" href="index.html">Trang chu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="products" href="products.html">San pham</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="about" href="about.html">Gioi thieu</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Lien he</a></li>
+          <li class="nav-item"><a class="nav-link" data-nav="login" href="login.html">Tai khoan</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="cart.html">Gio hang <span class="badge-cart" data-cart-count>0</span></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="section pt-4">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <p class="section-label">Gio hang</p>
+          <h2>San pham da chon</h2>
+        </div>
+        <a class="btn btn-outline-dark" href="products.html">Tiep tuc mua</a>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="card-soft">
+            <div class="table-responsive">
+              <table class="table align-middle">
+                <thead>
+                  <tr>
+                    <th>San pham</th>
+                    <th>Gia</th>
+                    <th>So luong</th>
+                    <th>Tong</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody data-cart-body>
+                  <tr><td colspan="5">Dang tai...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="card-soft">
+            <h5>Tom tat don hang</h5>
+            <div class="d-flex justify-content-between mt-3">
+              <span>Tam tinh</span>
+              <strong data-cart-summary>0d</strong>
+            </div>
+            <p class="small text-muted mt-2">Phi giao hang va thue tinh luc thanh toan.</p>
+            <a class="btn btn-accent w-100 mt-3" href="checkout.html">Tien hanh thanh toan</a>
+          </div>
+          <div class="card-soft mt-4">
+            <h6>Ma giam gia</h6>
+            <input type="text" class="form-control" placeholder="Nhap ma" />
+            <button class="btn btn-outline-dark w-100 mt-2">Ap dung</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card-soft">
+            <h5>Tuy chon giao hang</h5>
+            <div class="mt-3 d-grid gap-2">
+              <label class="d-flex justify-content-between align-items-center">
+                <span>Tieu chuan (2-4 ngay)</span>
+                <span class="text-muted">Mien phi</span>
+              </label>
+              <label class="d-flex justify-content-between align-items-center">
+                <span>Nhanh (1-2 ngay)</span>
+                <span class="text-muted">12.000d</span>
+              </label>
+              <label class="d-flex justify-content-between align-items-center">
+                <span>Trong ngay (noi thanh)</span>
+                <span class="text-muted">20.000d</span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card-soft">
+            <h5>Thanh toan an toan</h5>
+            <p class="text-muted">Bao mat thanh toan va doi tac giao hang uy tin.</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge-soft">Visa</span>
+              <span class="badge-soft">Mastercard</span>
+              <span class="badge-soft">Momo</span>
+              <span class="badge-soft">ZaloPay</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <p class="section-label">Goi y cho ban</p>
+          <h2>San pham nen xem</h2>
+        </div>
+      </div>
+      <div id="cartReco" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row g-4">
+              <div class="col-md-4" data-product-card data-product data-id="sku-006" data-name="Street Canvas" data-price="2050000" data-image="../IMG/shoe-2.svg">
+                <div class="product-card">
+                  <img src="../IMG/shoe-2.svg" alt="Street Canvas" />
+                  <h6 class="mt-3">Street Canvas</h6>
+                  <p class="text-muted">Co dien, de phoi do</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">2.050.000d</span>
+                    <button class="btn btn-sm btn-outline-dark" data-add-to-cart>Them vao gio</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4" data-product-card data-product data-id="sku-002" data-name="Metro Rise" data-price="2590000" data-image="../IMG/shoe-5.svg">
+                <div class="product-card">
+                  <img src="../IMG/shoe-5.svg" alt="Metro Rise" />
+                  <h6 class="mt-3">Metro Rise</h6>
+                  <p class="text-muted">Pho thi, ca tinh</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">2.590.000d</span>
+                    <button class="btn btn-sm btn-outline-dark" data-add-to-cart>Them vao gio</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4" data-product-card data-product data-id="sku-003" data-name="Daybreak" data-price="2190000" data-image="../IMG/shoe-6.svg">
+                <div class="product-card">
+                  <img src="../IMG/shoe-6.svg" alt="Daybreak" />
+                  <h6 class="mt-3">Daybreak</h6>
+                  <p class="text-muted">Dem em cho buoc dai</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">2.190.000d</span>
+                    <button class="btn btn-sm btn-outline-dark" data-add-to-cart>Them vao gio</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row g-4">
+              <div class="col-md-4" data-product-card data-product data-id="sku-004" data-name="Studio Flow" data-price="2390000" data-image="../IMG/shoe-1.svg">
+                <div class="product-card">
+                  <img src="../IMG/shoe-1.svg" alt="Studio Flow" />
+                  <h6 class="mt-3">Studio Flow</h6>
+                  <p class="text-muted">On dinh, de tap luyen</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">2.390.000d</span>
+                    <button class="btn btn-sm btn-outline-dark" data-add-to-cart>Them vao gio</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4" data-product-card data-product data-id="sku-005" data-name="Trail Fade" data-price="2790000" data-image="../IMG/shoe-3.svg">
+                <div class="product-card">
+                  <img src="../IMG/shoe-3.svg" alt="Trail Fade" />
+                  <h6 class="mt-3">Trail Fade</h6>
+                  <p class="text-muted">Bam tot tren dia hinh</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">2.790.000d</span>
+                    <button class="btn btn-sm btn-outline-dark" data-add-to-cart>Them vao gio</button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4" data-product-card data-product data-id="sku-007" data-name="Pulse Flex" data-price="2890000" data-image="../IMG/shoe-4.svg">
+                <div class="product-card">
+                  <img src="../IMG/shoe-4.svg" alt="Pulse Flex" />
+                  <h6 class="mt-3">Pulse Flex</h6>
+                  <p class="text-muted">Dan hoi tot</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">2.890.000d</span>
+                    <button class="btn btn-sm btn-outline-dark" data-add-to-cart>Them vao gio</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#cartReco" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#cartReco" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h5>USTEPUP</h5>
+          <p>Giay em ai, di that de.</p>
+        </div>
+        <div class="col-md-2">
+          <h6>Mua sam</h6>
+          <ul class="list-unstyled">
+            <li><a href="products.html">Tat ca san pham</a></li>
+            <li><a href="product.html">Noi bat</a></li>
+            <li><a href="cart.html">Gio hang</a></li>
+          </ul>
+        </div>
+        <div class="col-md-2">
+          <h6>Thuong hieu</h6>
+          <ul class="list-unstyled">
+            <li><a href="about.html">Gioi thieu</a></li>
+            <li><a href="contact.html">Lien he</a></li>
+            <li><a href="login.html">Tai khoan</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Ho tro</h6>
+          <p>Thu 2 - Thu 6: 9:00 - 18:00</p>
+          <p>support@ustepup.com</p>
+        </div>
+      </div>
+      <div class="text-center mt-4 small">2026 USTEPUP. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../JS/products-data.js"></script>
+  <script src="../JS/main.js"></script>
+</body>
+</html>
